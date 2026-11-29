@@ -23059,5 +23059,47 @@
   "catch_pct": 18,
   "basis": "조과+본문+날씨+시간대",
   "score": 42
+ },
+ {
+  "date": "2026-11-29",
+  "wd": "일",
+  "title": "2026. 11. 29. 일. 11월 말 사릿물에 쭈갑낚시!",
+  "link": "https://blog.naver.com/lamarfishing/224497426990",
+  "sent": 77,
+  "weather": 41,
+  "tags": [
+   "파도/너울",
+   "비",
+   "추위",
+   "물색 탁함"
+  ],
+  "species": [
+   "주꾸미",
+   "갑오징어"
+  ],
+  "lunar": "10/21",
+  "mul": "12물",
+  "jj_n": 0,
+  "jj_med": null,
+  "jj_max": null,
+  "jj_min": null,
+  "gg_med": null,
+  "gg_max": null,
+  "gg_min": null,
+  "am": 69,
+  "pre_lunch": null,
+  "post_lunch": null,
+  "pm": 26,
+  "lt": null,
+  "key": [
+   "수온도 점점 떨어지고 있어서 아무래도 사람처럼 추워질 수록 몸이 느려지는 건 쭈갑들도 마찬가지라 오늘같은 사릿물때에 과연 얼마나 잡을 수 있을지 궁금하더라고요.",
+   "오전에 불었던 바람이 잦아드니 따스함이 느껴질정도로 날씨는 참 좋았답니다.",
+   "폭발적인 입질은 전혀 없었고 활성도가 좋았던 때에도 한 두마리씩 나와줄 뿐이었죠."
+  ],
+  "seg_avg": 48,
+  "stats": "",
+  "catch_pct": null,
+  "basis": "본문+날씨+시간대",
+  "score": 54
  }
 ]
