@@ -23101,5 +23101,41 @@
   "catch_pct": null,
   "basis": "본문+날씨+시간대",
   "score": 54
+ },
+ {
+  "date": "2026-12-01",
+  "wd": "화",
+  "title": "2026. 12. 01. 화. 12월이지만 포근했던 쭈꾸미낚시!",
+  "link": "https://blog.naver.com/lamarfishing/224500365614",
+  "sent": 72,
+  "weather": 75,
+  "tags": [],
+  "species": [
+   "주꾸미"
+  ],
+  "lunar": "10/23",
+  "mul": "조금",
+  "jj_n": 0,
+  "jj_med": null,
+  "jj_max": null,
+  "jj_min": null,
+  "gg_med": null,
+  "gg_max": null,
+  "gg_min": null,
+  "am": 32,
+  "pre_lunch": null,
+  "post_lunch": null,
+  "pm": 35,
+  "lt": null,
+  "key": [
+   "폭발적으로 나오는 느낌은 아니었지만 그낭 한 마리 한 마리씩 꾸준히 나와줘서 진득하게 공략을 해봤습니다.",
+   "물색을 보고 최대한 물색이 좋은 곳들 위주로 다녀야겠다는 판단이 유효했지만 그렇다고 바다 전체의 물색이 안정된 건 아니어서 그런지 어디든 활성도가 떨어지더라고요.",
+   "오늘은 왠지 나오지 않을 것 같던 쌍걸이도 나와주고요~"
+  ],
+  "seg_avg": 34,
+  "stats": "",
+  "catch_pct": null,
+  "basis": "본문+날씨+시간대",
+  "score": 62
  }
 ]
