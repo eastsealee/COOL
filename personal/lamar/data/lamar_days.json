@@ -23137,5 +23137,43 @@
   "catch_pct": null,
   "basis": "본문+날씨+시간대",
   "score": 62
+ },
+ {
+  "date": "2026-12-02",
+  "wd": "수",
+  "title": "2026. 12. 02. 수. 포근함과 활성도가 유지된 쭈꾸미 낚시",
+  "link": "https://blog.naver.com/lamarfishing/224503165625",
+  "sent": 38,
+  "weather": 67,
+  "tags": [
+   "물색 탁함"
+  ],
+  "species": [
+   "주꾸미"
+  ],
+  "lunar": "10/24",
+  "mul": "무시",
+  "jj_n": 0,
+  "jj_med": null,
+  "jj_max": null,
+  "jj_min": null,
+  "gg_med": null,
+  "gg_max": null,
+  "gg_min": null,
+  "am": 25,
+  "pre_lunch": null,
+  "post_lunch": null,
+  "pm": 50,
+  "lt": null,
+  "key": [
+   "물도 점점 약해졌고 바람도 덜 불어줘서 물색이 좀 돌아왔을거라 생각했는데요~",
+   "첫 포인트에 가보니 역시나 물색이 조금 더 좋아졌더라고요.",
+   "그러다가 입질이 뚝 끊어져서 다시 포인트를 이동해봤는데요~"
+  ],
+  "seg_avg": 38,
+  "stats": "",
+  "catch_pct": null,
+  "basis": "본문+날씨+시간대",
+  "score": 50
  }
 ]
