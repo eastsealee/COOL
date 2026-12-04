@@ -23175,5 +23175,47 @@
   "catch_pct": null,
   "basis": "본문+날씨+시간대",
   "score": 50
+ },
+ {
+  "date": "2026-12-04",
+  "wd": "금",
+  "title": "2026. 12. 04. 금. 26년 마지막 쭈꾸미낚시 출조.",
+  "link": "https://blog.naver.com/lamarfishing/224504613556",
+  "sent": 61,
+  "weather": 58,
+  "tags": [
+   "파도/너울",
+   "맑음/잔잔",
+   "추위",
+   "물색 탁함",
+   "배 많음"
+  ],
+  "species": [
+   "주꾸미"
+  ],
+  "lunar": "10/26",
+  "mul": "2물",
+  "jj_n": 0,
+  "jj_med": null,
+  "jj_max": null,
+  "jj_min": null,
+  "gg_med": null,
+  "gg_max": null,
+  "gg_min": null,
+  "am": 74,
+  "pre_lunch": null,
+  "post_lunch": null,
+  "pm": 34,
+  "lt": null,
+  "key": [
+   "폭발적으로 나오는 건 아니지만 꾸준히 나와주더라고요.",
+   "파도가 생길정도는 아니었지만 약간 배를 잡을 때 귀찮은 정도의 바람이 불었습니다.",
+   "오후가 되니 바람도 좀 줄고 날이 따뜻해서 좋은데 계획한대로 나와주지 않아서 얼마나 답답했는지 모르겠어요."
+  ],
+  "seg_avg": 54,
+  "stats": "",
+  "catch_pct": null,
+  "basis": "본문+날씨+시간대",
+  "score": 58
  }
 ]
