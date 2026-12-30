@@ -10618,5 +10618,25 @@
   "cal_jj": 0.74,
   "cal_gg": 0.5,
   "n": 17
+ },
+ {
+  "made": "2026-12-31",
+  "target": "2026-12-31",
+  "lead": 0,
+  "kind": "예상",
+  "mul": "조금",
+  "pct": 41,
+  "score": 55,
+  "jj_raw": null,
+  "gg_raw": null,
+  "jj": null,
+  "gg": null,
+  "jj_max": null,
+  "gg_max": null,
+  "am": 39,
+  "pm": 38,
+  "cal_jj": 0.74,
+  "cal_gg": 0.5,
+  "n": 17
  }
 ]
